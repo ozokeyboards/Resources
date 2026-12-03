@@ -1,1 +1,55 @@
+Plug it into a Type-C port to automatically switch to wired mode; the light bar above the directional buttons will flash red three times.
+ 1. 2.4 GHz Mode:
+ To re-pair the receiver, press and hold the FN+V key combination. The indicator light will flash red rapidly (3 times per second) to search for the receiver. Once connected, the red light will remain steady for 3 seconds before turning off. If no paired receiver is found within 60 seconds, the pairing process will exit. The keyboard has a 20-second reconnection window during which the indicator light will flash red slowly; if reconnection fails, the light will turn off and the keyboard will enter sleep mode.After a successful reconnection, the red indicator light will remain on for 3
+ seconds before turning off; the keyboard enters sleep mode after 10 minutes of inactivity.
+ 2. Bluetooth Mode:
+ The Bluetooth connection shortcut consists of the Z, X, and C keys. Press and hold FN + Z, X, or C for 3 seconds to broadcast; a short press of any of these keys switches between Bluetooth devices. After holding the shortcut for 3 seconds to enter pairing mode, the indicator light (corresponding to the Bluetooth device—Z, X, or C—in red) flashes rapidly (3 times per second).After successful pairing, the indicator light stays on for 3 seconds before turning off. If no pairing device is found within 60 seconds, the pairing process ends and the indicator light turns off. When the keyboard attempts to reconnect,
+ , the indicator light will flash slowly for 20 seconds; if reconnection fails, the indicator light will turn off and the keyboard will enter sleep mode. After the keyboard successfully reconnects, the indicator light will remain on for 3
+
+ The colors corresponding to Bluetooth devices 1, 2, and 3 are as follows:
+ T80	
+ Bluetooth Z-Red Light	 Corresponding Bluetooth names:
+ Bluetooth X – Red light	 Corresponding Bluetooth name:
+ Same as above
+ Bluetooth C - Red Light	 Corresponding Bluetooth name:
+ Same as above
+
+ seconds before turning off; if the keyboard is not used, it enters sleep mode after 10 minutes
+
+ 3.0 / T80	 5.0
+
+ Fn Key Combination Functions
+ 1. Press and hold Fn + Backspace for 3 seconds to restore the keyboard to factory settings; the backlight will flash red, green, and blue three times.
+2. Press Fn + M to switch between Windows and Mac systems.
+ When switching to Windows, the CAPS LOCK key flashes blue three times; when switching to macOS, it flashes white three times
+ indication
+ 3. Fn + Win	 Locks the Win key
+ 4. Driver settings: 5 levels of key delay; default is level 3.
+ 5. When no USB device is connected, use Fn+Z/X/C/V to switch between 2.4G/BT1/BT2/BT3.
+ a. Fn+Z—Press briefly to switch to Bluetooth Device 1; press and hold for 3 seconds to enter pairing mode. b. Fn+X—Press briefly to switch to Bluetooth Device 2; press and hold for 3 seconds to enter pairing mode. c. Fn+C—Press briefly to switch to Bluetooth Device 3; press and hold for 3 seconds to enter pairing mode. d. Fn+V—Press and hold for 3 seconds to enter 2.4G pairing receiver mode.
+ 6. FN+Delete—Check current battery level: “0–1” (10 LEDs) display 10 battery level indicators; levels 3 and below light up red,
+ level 4 and above glow green.
+ Note: Battery level is displayed while holding the key combination; releasing the keys returns to the current lighting effect.
+
+ Low-Power Mode: When not connected to USB, if the battery level is 20% or lower, the ESC key will slowly flash red to alert the user to charge the device.
+ (Note: When the battery voltage drops below 5%, the keyboard will stop functioning entirely. At this point, pressing any key will cause the entire keyboard to flash as a warning; no other functions will respond. Please inform customers that they must plug in the USB cable and charge the battery to at least 5% to wake the keyboard and restore normal operation.)
+
+ VI. FN Key Combinations for Lighting Adjustment Modes
+ Lighting Effect Numbers: [0: Off, 1: Steady On, 2: Breathing Mode, 3: Dreamy Rainbow, 4: Ready to Go, 5: Walk in the Rain, 6: Rainbow Roulette, 7: Key Ripples,8: Starry Sky, 9: Endless Flow, 10: Go With the Flow (Default), 11: Shadow Follow, 12: Dazzling Light Waves, 13: Spinning Windmill, 14: Colorful Waterfall, 15: Blossoming Prosperity, 16: Gaming Lighting: Default FPS Mode: ESC, W/A/S/D/↑/↓/
+ ←/→, bright blue light; customizable via driver.】
+ 1. FN+Q	 Turn all lights on/off
+ 2. FN+W	 Previous lighting effect
+ 3. FN+E	 Next lighting effect
+ 4. FN+R	 Increase lighting speed
+ 5. FN+T	 Slow down light speed
+ 6. FN+A	 Increase light brightness
+ 7. FN+S	 Decrease light brightness
+8. FN+D	 Backlight Color Cycle: Mixed Colors – Red – Green – Blue – Yellow – Purple – Cyan – White
+ 9. FN+Backspace > 3 seconds	 Resets the keyboard to factory settings; the entire backlight cycles through red, green, and blue, flashing three times.
+ 10. FN+PGUP	 Turn on/off the 8 LEDs on the left side of the light bar above the arrow keys
+ 11. FN + PGDN	 Turns the 4 LEDs on the right side of the light bar above the arrow keys on or off
+ 12. FN + ↑	 Toggle the light bar’s lighting mode
+ 13. FN + ↓	 Toggle the light bar color
+ 14. FN+F	 Turn key backlight on/off (Press once to turn off the key backlight (the light bar remains on); press
+ a second time to turn all lights back on)
 
